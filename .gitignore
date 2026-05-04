@@ -1,0 +1,25 @@
+# Keil / uVision build artifacts
+*.axf
+*.hex
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.lnp
+*.bak
+*.htm
+*.dep
+
+# Keil GUI/layout (optional — ignore if you want to track it)
+*.uvgui*
+
+# Keil workspace/settings (keep .uvopt if you want local settings)
+# digital_clock.uvopt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
