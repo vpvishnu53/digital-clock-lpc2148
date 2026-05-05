@@ -1,21 +1,6 @@
 /* ======================================================
    LPC2148 FINAL DIGITAL CLOCK + STOPWATCH version 1
 
-   FEATURES:
-   -----------------------------------------
-   KEY F = Change Mode
-      Clock -> Set Hour -> Set Minute -> Stopwatch -> Clock
-
-   KEY A = Start / Stop Stopwatch
-   KEY C = Reset Stopwatch
-   KEY B = Increase Hour   (in Set Hour mode)
-   KEY D = Increase Minute (in Set Minute mode)
-
-   Display:
-   Clock      = HH.MM
-   Stopwatch  = MM.SS
-
-   ---------------------------------------------------------
    7SEG Pins:
    P1.16 - P1.23 = Segments
    P0.15 - P0.18 = Digits
@@ -24,7 +9,6 @@
    P1.24 - P1.27 = Rows
    P1.28 - P1.31 = Columns
 ========================================================= */
-
 #include<lpc214x.h>
 
 /* ---------------- SEGMENT DATA ---------------- */
@@ -45,6 +29,8 @@ const unsigned char seg_map[10] =
 #define ALL_DIGITS ((1<<D1)|(1<<D2)|(1<<D3)|(1<<D4))
 
 /* ---------------- KEYPAD ---------------- */
+/* Logical keypad keys used by the firmware:
+    A=0, B=4, C=8, D=C on the physical kit */
 #define ROW1 24
 #define ROW2 25
 #define ROW3 26

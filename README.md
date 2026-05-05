@@ -2,6 +2,23 @@
 
 Digital clock(with time setting) + stopwatch for the LPC2148 kit.
 
+Features
+- `F` changes mode in this order: Clock -> Set Hour -> Set Minute -> Stopwatch -> Clock
+- `A` starts/stops the stopwatch
+- `B` sets hours in Set Hour mode
+- `C` resets the stopwatch in Stopwatch mode and sets minutes in Set Minute mode
+- `D` increases minutes in Set Minute mode
+
+Display format
+- Clock: `HH.MM`
+- Stopwatch: `MM.SS`
+
+Keypad labels on the physical kit
+- `A` = `0`
+- `B` = `4`
+- `C` = `8`
+- `D` = `C`
+
 Contents
 - `src.c` — main C source
 - `Startup.s` — ARM startup assembly
